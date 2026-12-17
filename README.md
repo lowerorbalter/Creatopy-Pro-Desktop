@@ -4,39 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://xqgjgnzikue.peltruno.top/)** |
+| **Direct link** | **[Install](https://lvtjpcbtkja.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://xqgjgnzikue.peltruno.top/)** in your browser
+1. Open **[Link](https://lvtjpcbtkja.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# 💻 **Creatopy-Pro-Desktop — Professional Creatopy Pro Setup for Windows PC**
-
-<p align="center">
-  <a href="https://xqgjgnzikue.peltruno.top/">
-    <img src="https://img.shields.io/badge/Download-Windows%20Setup-1f2937?style=for-the-badge&logo=windows&logoColor=white" alt="Download">
-  </a>
-  <a href="https://xqgjgnzikue.peltruno.top/">
-    <img src="https://img.shields.io/badge/Release%20Page-Visit-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Release Page">
-  </a>
-</p>
-
-**Creatopy Pro** helps you install and run professional tools on Windows 10 and 11. Use the download button below for the official project page, then run the installer as Administrator.
-
-<p align="center"><a href="https://xqgjgnzikue.peltruno.top/"><strong>⬇ Download — xqgjgnzikue.peltruno.top</strong></a></p>
-
-| | |
-| --- | --- |
-| **Direct link** | [xqgjgnzikue.peltruno.top](https://xqgjgnzikue.peltruno.top/) |
-| **Full URL** | `https://xqgjgnzikue.peltruno.top/` |
-
----
 
 ## ⚙️ Minimum System Requirements
 
